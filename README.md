@@ -1,4 +1,4 @@
-# Aula 09 — API com JSON (Flask + Firebird)
+# Aula 09 — Programação Web Back-end
 
 Programação Web Back-end · prof.ª Lais Ribeiro Sinatra · DEV CODE
 
